@@ -1,4 +1,4 @@
-# 🚀 CareerGraph
+#  CareerGraph
 
 > A Graph-Based Career Path Recommendation System
 
@@ -11,15 +11,15 @@
 
 CareerGraph is an intelligent career navigation platform that models professional progression as a directed weighted graph. It helps professionals visualize potential career paths, identify skill gaps, and discover learning resources to achieve their career goals.
 
-### ✨ Key Features
+###  Key Features
 
-- **🗺️ Career Path Visualization**: Interactive graph showing all possible career transitions
-- **🎯 Optimal Path Finding**: Uses Dijkstra's algorithm to find the most efficient career path
-- **📊 Skill Gap Analysis**: Identifies missing skills between current and target roles
-- **📚 Learning Resources**: Recommends courses and resources for skill acquisition
-- **🔍 Interactive Exploration**: Zoom, pan, and explore career possibilities
+- **Career Path Visualization**: Interactive graph showing all possible career transitions
+- **Optimal Path Finding**: Uses Dijkstra's algorithm to find the most efficient career path
+- **Skill Gap Analysis**: Identifies missing skills between current and target roles
+- **Learning Resources**: Recommends courses and resources for skill acquisition
+- **Interactive Exploration**: Zoom, pan, and explore career possibilities
 
-## 🏗️ Architecture
+##Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
@@ -42,7 +42,7 @@ CareerGraph is an intelligent career navigation platform that models professiona
 └─────────────────────────────────────────────────────────────────┘
 ```
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Backend
 | Technology | Purpose |
@@ -68,7 +68,7 @@ CareerGraph is an intelligent career navigation platform that models professiona
 | Docker | Containerization |
 | Docker Compose | Multi-container orchestration |
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Docker & Docker Compose
@@ -142,7 +142,7 @@ careergraph/
 └── README.md
 ```
 
-## 📸 Screenshots
+## Screenshots
 
 <details>
 <summary>Click to view screenshots</summary>
@@ -158,7 +158,7 @@ careergraph/
 
 </details>
 
-## 🔌 API Endpoints
+## API Endpoints
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -181,7 +181,7 @@ curl -X POST "http://localhost:8000/recommend-path" \
   }'
 ```
 
-## 🧮 Algorithms
+##  Algorithms
 
 ### Career Path Finding
 Uses **Dijkstra's shortest path algorithm** where:
@@ -197,7 +197,7 @@ skill_gap = target_role_skills - current_skills
 
 Resources are mapped to each missing skill for learning recommendations.
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
