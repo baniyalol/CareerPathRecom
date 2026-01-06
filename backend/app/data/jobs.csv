@@ -1,0 +1,43 @@
+job_id,title,level,department,description,avg_salary
+J001,Junior Developer,1,Engineering,Entry-level software developer focusing on learning and contributing to team projects,65000
+J002,Software Developer,2,Engineering,Mid-level developer responsible for building and maintaining software applications,85000
+J003,Senior Developer,3,Engineering,Experienced developer leading technical decisions and mentoring junior developers,120000
+J004,Tech Lead,4,Engineering,Technical leader responsible for architecture decisions and team technical direction,145000
+J005,Engineering Manager,5,Engineering,Manages engineering teams and drives technical strategy,165000
+J006,Director of Engineering,6,Engineering,Oversees multiple engineering teams and sets department-wide technical vision,200000
+J007,VP of Engineering,7,Engineering,Executive leader responsible for entire engineering organization,250000
+J008,CTO,8,Engineering,Chief Technology Officer - sets company-wide technical strategy,350000
+J009,Junior Data Analyst,1,Data,Entry-level analyst working with data visualization and basic analysis,60000
+J010,Data Analyst,2,Data,Analyzes data to provide business insights and recommendations,80000
+J011,Senior Data Analyst,3,Data,Leads complex analytical projects and mentors junior analysts,105000
+J012,Data Scientist,3,Data,Applies statistical models and machine learning to solve business problems,125000
+J013,Senior Data Scientist,4,Data,Leads ML projects and develops advanced analytical solutions,150000
+J014,ML Engineer,4,Data,Builds and deploys machine learning systems at scale,155000
+J015,Principal Data Scientist,5,Data,Sets data science strategy and leads cross-functional initiatives,175000
+J016,Head of Data,6,Data,Leads entire data organization including analytics and data science,210000
+J017,Junior Product Manager,1,Product,Entry-level PM learning product development fundamentals,70000
+J018,Product Manager,2,Product,Owns product roadmap and works with engineering to deliver features,100000
+J019,Senior Product Manager,3,Product,Leads major product initiatives and mentors junior PMs,130000
+J020,Director of Product,4,Product,Manages product team and sets product strategy,170000
+J021,VP of Product,5,Product,Executive leader responsible for company product vision,220000
+J022,Chief Product Officer,6,Product,Sets company-wide product strategy and vision,280000
+J023,Junior Designer,1,Design,Entry-level designer creating UI components and assets,55000
+J024,UX Designer,2,Design,Designs user experiences and conducts user research,85000
+J025,Senior UX Designer,3,Design,Leads design projects and establishes design patterns,115000
+J026,Design Lead,4,Design,Leads design team and sets design direction,140000
+J027,Head of Design,5,Design,Oversees entire design organization,175000
+J028,DevOps Engineer,2,Engineering,Manages infrastructure and deployment pipelines,95000
+J029,Senior DevOps Engineer,3,Engineering,Leads infrastructure architecture and automation,130000
+J030,Platform Engineer,3,Engineering,Builds and maintains internal developer platforms,125000
+J031,Site Reliability Engineer,3,Engineering,Ensures system reliability and performance,135000
+J032,Principal Engineer,5,Engineering,Individual contributor driving technical excellence across organization,180000
+J033,Staff Engineer,4,Engineering,Senior IC solving complex cross-team technical challenges,160000
+J034,Solutions Architect,4,Engineering,Designs technical solutions for complex business problems,155000
+J035,Frontend Developer,2,Engineering,Specializes in building user interfaces and web applications,90000
+J036,Senior Frontend Developer,3,Engineering,Leads frontend architecture and UI development,125000
+J037,Backend Developer,2,Engineering,Specializes in server-side development and APIs,92000
+J038,Senior Backend Developer,3,Engineering,Leads backend architecture and system design,128000
+J039,Full Stack Developer,2,Engineering,Works across frontend and backend technologies,95000
+J040,Senior Full Stack Developer,3,Engineering,Leads full stack development and architecture decisions,130000
+
+

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Nodes -->
+  <circle cx="20" cy="50" r="8" fill="url(#grad1)"/>
+  <circle cx="50" cy="25" r="8" fill="url(#grad1)"/>
+  <circle cx="80" cy="50" r="8" fill="url(#grad1)"/>
+  <circle cx="50" cy="75" r="8" fill="url(#grad1)"/>
+  
+  <!-- Edges -->
+  <line x1="28" y1="47" x2="42" y2="28" stroke="url(#grad1)" stroke-width="3" stroke-linecap="round"/>
+  <line x1="58" y1="28" x2="72" y2="47" stroke="url(#grad1)" stroke-width="3" stroke-linecap="round"/>
+  <line x1="28" y1="53" x2="42" y2="72" stroke="url(#grad1)" stroke-width="3" stroke-linecap="round"/>
+  <line x1="58" y1="72" x2="72" y2="53" stroke="url(#grad1)" stroke-width="3" stroke-linecap="round"/>
+  <line x1="50" y1="33" x2="50" y2="67" stroke="url(#grad1)" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+</svg>

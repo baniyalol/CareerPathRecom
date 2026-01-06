@@ -1,0 +1,226 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-surface text-dark-200 antialiased;
+    font-family: 'DM Sans', system-ui, sans-serif;
+  }
+  
+  ::selection {
+    @apply bg-primary-500/30 text-white;
+  }
+  
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-surface;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-dark-600 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-dark-500;
+  }
+}
+
+/* Custom component styles */
+@layer components {
+  .glass-card {
+    @apply bg-surface-raised/80 backdrop-blur-xl border border-dark-700/50 rounded-2xl shadow-card;
+  }
+  
+  .glass-card-hover {
+    @apply glass-card transition-all duration-300 hover:border-primary-500/40 hover:shadow-glow hover:bg-surface-overlay/80;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary-400 to-accent-400 bg-clip-text text-transparent;
+  }
+  
+  .gradient-text-reverse {
+    @apply bg-gradient-to-r from-accent-400 to-primary-400 bg-clip-text text-transparent;
+  }
+  
+  .gradient-border {
+    @apply relative;
+  }
+  
+  .gradient-border::before {
+    content: '';
+    @apply absolute inset-0 rounded-2xl p-[1px] bg-gradient-to-r from-primary-500 via-accent-500 to-primary-500;
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+  }
+  
+  .btn-primary {
+    @apply px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 text-white font-semibold rounded-xl
+           transition-all duration-300 hover:shadow-glow hover:from-primary-500 hover:to-primary-400 
+           active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100
+           border border-primary-400/20;
+  }
+  
+  .btn-secondary {
+    @apply px-6 py-3 bg-surface-overlay text-dark-200 font-semibold rounded-xl border border-dark-600
+           transition-all duration-300 hover:border-primary-500/50 hover:bg-surface-overlay/80 hover:text-dark-100
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .btn-accent {
+    @apply px-6 py-3 bg-gradient-to-r from-accent-600 to-accent-500 text-white font-semibold rounded-xl
+           transition-all duration-300 hover:shadow-glow-accent hover:from-accent-500 hover:to-accent-400
+           active:scale-[0.98] border border-accent-400/20;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 bg-surface-overlay/50 border border-dark-600 rounded-xl text-dark-100
+           placeholder-dark-500 transition-all duration-300
+           focus:outline-none focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20
+           focus:bg-surface-overlay;
+  }
+  
+  .label-text {
+    @apply text-sm font-medium text-dark-300 mb-2 block;
+  }
+  
+  .section-title {
+    @apply text-2xl font-bold text-dark-50 mb-6;
+  }
+  
+  .chip {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium
+           bg-surface-overlay text-dark-300 border border-dark-600;
+  }
+  
+  .chip-primary {
+    @apply chip bg-primary-500/15 text-primary-300 border-primary-500/30;
+  }
+  
+  .chip-accent {
+    @apply chip bg-accent-500/15 text-accent-300 border-accent-500/30;
+  }
+  
+  .chip-success {
+    @apply chip bg-emerald-500/15 text-emerald-300 border-emerald-500/30;
+  }
+  
+  .chip-warning {
+    @apply chip bg-amber-500/15 text-amber-300 border-amber-500/30;
+  }
+  
+  .tooltip {
+    @apply absolute z-50 px-3 py-2 text-sm bg-surface-raised border border-dark-600 rounded-lg shadow-xl
+           animate-fade-in pointer-events-none;
+  }
+  
+  .stat-card {
+    @apply glass-card p-6 text-center;
+  }
+  
+  .stat-value {
+    @apply text-3xl font-bold gradient-text;
+  }
+  
+  .stat-label {
+    @apply text-sm text-dark-400 mt-1;
+  }
+  
+  /* Badge styles */
+  .badge {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium;
+  }
+  
+  .badge-primary {
+    @apply badge bg-primary-500/10 text-primary-400 border border-primary-500/20;
+  }
+  
+  .badge-accent {
+    @apply badge bg-accent-500/10 text-accent-400 border border-accent-500/20;
+  }
+}
+
+/* Graph node styles */
+.graph-node {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.graph-node:hover {
+  filter: brightness(1.2);
+}
+
+.graph-node-highlighted {
+  filter: drop-shadow(0 0 8px rgba(16, 185, 129, 0.8));
+}
+
+/* Loading animation */
+.loading-dots {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.loading-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: loadingDot 1.4s ease-in-out infinite;
+}
+
+.loading-dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.loading-dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes loadingDot {
+  0%, 80%, 100% {
+    transform: scale(0.6);
+    opacity: 0.5;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Path step connector */
+.path-connector {
+  @apply relative;
+}
+
+.path-connector::after {
+  content: '';
+  @apply absolute left-6 top-full w-0.5 h-8 bg-gradient-to-b from-primary-500 to-transparent;
+}
+
+.path-connector:last-child::after {
+  display: none;
+}
+
+/* Subtle animated background */
+.animated-bg {
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
